@@ -15,8 +15,10 @@ learning, programming, and whatever else seems interesting at the time.
 <url>https://joehalliwell.com/profile.jpg</url>
 <title>Joe Halliwell</title>
 <link>https://joehalliwell.com/</link>
+<height>157</height>
+<width>144</width>
 </image>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 24 Oct 2026 23:00:00 GMT</lastBuildDate>
 <item>
   <title>Here’s the intelligence explosion</title>
@@ -102,7 +104,7 @@ Figure&nbsp;1: Key infographic from the Naam post, acknowledging that AI speeds 
   <category>singularity</category>
   <guid>https://joehalliwell.com/posts/recursive-self-improvement-blowup.html</guid>
   <pubDate>Sat, 24 Oct 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://joehalliwell.com/assets/images/rsi-chart.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://joehalliwell.com/assets/images/rsi-chart.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
 </item>
 <item>
   <title>Does any of the OpenAI maths have real-world consequences?</title>
@@ -261,7 +263,7 @@ Figure&nbsp;2: The faceplate of the iconic Minimoog: form follows function preci
   <category>software</category>
   <guid>https://joehalliwell.com/posts/knob-per-function-apis/</guid>
   <pubDate>Sat, 29 Aug 2026 23:00:00 GMT</pubDate>
-  <media:content url="https://joehalliwell.com/posts/knob-per-function-apis/minimoog.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://joehalliwell.com/posts/knob-per-function-apis/minimoog.jpg" medium="image" type="image/jpeg" height="70" width="144"/>
 </item>
 <item>
   <title>Per-Layer Embeddings vs. Engram</title>
