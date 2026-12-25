@@ -5,8 +5,10 @@ _freeze/
 .jupyter_cache/
 .venv/
 _quarto_internal_scss_error.scss
+**/*.quarto_ipynb
 
-.rumdl_cache/
+# Temp files
+temp/
 
 # Editors and OS
 .DS_Store
@@ -14,8 +16,10 @@ _quarto_internal_scss_error.scss
 *.sublime-project
 *.sublime-workspace
 
-**/*.quarto_ipynb
+# Precommit
+.rumdl_cache/
 
 # Claude Code (local settings and agent worktrees)
 .claude/settings.local.json
 .claude/worktrees/
+
